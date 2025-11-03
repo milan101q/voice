@@ -1,0 +1,7 @@
+{
+  "name": "AI Karaoke Sing-Along",
+  "description": "An interactive app that allows users to sing any song in their own AI-generated voice, complete with an animated avatar. Leveraging multiple Gemini models for lyric analysis, voice synthesis, and video generation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
